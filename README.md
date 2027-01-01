@@ -1,101 +1,114 @@
 
-# ☀️ AI-Based Solar Panel Fault Detection
+<div align="center">
 
-An AI-powered system for detecting and classifying solar panel faults using thermal images and deep learning.
+# ☀️ SolarGuard AI
 
-## 📌 Project Overview
+### AI-Based Solar Panel Fault Detection Using Thermal Images
 
-Solar panel defects can reduce energy efficiency and increase maintenance costs. This project uses deep learning to identify faults from thermal images, helping automate solar panel inspection.
+An intelligent deep learning system for automated solar panel fault classification and maintenance support.
 
-The system uses a ResNet-18 model trained on the PVF-10 thermal image dataset.
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep_Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
-## 📸 Application Screenshot
+![Accuracy](https://img.shields.io/badge/Accuracy-92.60%25-success?style=for-the-badge)
+![Model](https://img.shields.io/badge/Model-ResNet--18-blueviolet?style=for-the-badge)
 
-### SolarGuard AI Dashboard
+</div>
+
+---
+
+## 📸 Application Dashboard
 
 ![SolarGuard AI Dashboard](dashboard.webp)
 
+---
+
+## 📖 Project Overview
+
+Solar panel faults can reduce energy efficiency and increase maintenance costs. SolarGuard AI uses deep learning to identify and classify faults from thermal images.
+
+The system uses a ResNet-18 model trained on the PVF-10 dataset and provides an interactive web interface for image-based fault prediction.
+
 ## ✨ Key Features
 
-- Thermal image-based fault detection
-- Deep learning-based classification
-- Interactive web interface
-- Image upload and prediction
-- Fault classification across 10 categories
+- Thermal image upload and analysis
+- AI-powered fault classification
+- Interactive prediction dashboard
+- Classification across 10 categories
 - REST API integration
+- Automated image preprocessing
 
 ## 🛠️ Technology Stack
 
-### Frontend
-- React.js
-- Vite
-- JavaScript
-- HTML & CSS
-
-### Backend
-- Python
-- FastAPI
-- Uvicorn
-
-### Artificial Intelligence
-- Deep Learning
-- ResNet-18
-- Thermal Image Classification
+| Component | Technology |
+|---|---|
+| Frontend | React.js, Vite |
+| Backend | Python, FastAPI |
+| Deep Learning | PyTorch, ResNet-18 |
+| Dataset | PVF-10 |
+| API Server | Uvicorn |
 
 ## 📊 Model Performance
 
-| Evaluation Metric | Result |
-|-------------------|--------|
+| Metric | Score |
+|---|---:|
 | Accuracy | 92.60% |
 | Precision | 92.95% |
 | Recall | 92.60% |
 | F1-Score | 92.65% |
 
-## 🧠 Model Architecture
+## 🧠 Model Configuration
 
-- Model: ResNet-18
-- Dataset: PVF-10
-- Input Image Size: 112 × 112
-- Number of Classes: 10
-- Task: Image Classification
+| Parameter | Details |
+|---|---|
+| Architecture | ResNet-18 |
+| Dataset | PVF-10 |
+| Input Size | 112 × 112 |
+| Classes | 10 |
+| Task | Image Classification |
 
 ## ⚙️ System Workflow
 
-1. User uploads a thermal image.
-2. The system preprocesses the image.
-3. The trained deep learning model analyzes the image.
-4. The model predicts the fault category.
-5. The prediction result is displayed on the web interface.
+```mermaid
+flowchart LR
+    A[Thermal Image] --> B[Preprocessing]
+    B --> C[ResNet-18 Model]
+    C --> D[Fault Classification]
+    D --> E[Prediction Dashboard]
+```
 
 ## 🎯 Project Objectives
 
-- Automate solar panel fault identification.
+- Automate solar panel fault detection.
 - Reduce manual inspection efforts.
 - Support predictive maintenance.
 - Improve solar energy system reliability.
 
-## 🚀 Future Improvements
+## 🚀 Future Enhancements
 
-- Real-time thermal image processing
-- Support for additional fault categories
-- Integration with thermal cameras
-- Cloud-based deployment
-- Model explainability using Grad-CAM
+- Real-time thermal image analysis
+- Thermal camera integration
+- Cloud deployment
+- Grad-CAM model explainability
 
-## 🔬 Research Publication
-
-This project is associated with the research work:
+## 🔬 Research Work
 
 **AI-Based Solar Panel Fault Detection Using Thermal Images**
 
-## 🎓 Academic Project
+This project is associated with academic research in deep learning and photovoltaic fault detection.
 
-Developed as part of a B.Tech Computer Science and Engineering project, specializing in Artificial Intelligence and Machine Learning.
+## 🎓 Academic Information
 
-## 📄 License
+Developed as a B.Tech Computer Science and Engineering project specializing in Artificial Intelligence and Machine Learning.
 
-License information will be updated.
+---
 
-## ⭐ Support
+<div align="center">
 
-If you find this project useful, consider giving it a star.
+**Built with Python, React and Deep Learning**
+
+⭐ If you find this project useful, consider giving it a star!
+
+</div>
