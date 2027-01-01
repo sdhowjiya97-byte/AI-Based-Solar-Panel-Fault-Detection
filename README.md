@@ -9,6 +9,12 @@ Solar panel defects can reduce energy efficiency and increase maintenance costs.
 
 The system uses a ResNet-18 model trained on the PVF-10 thermal image dataset.
 
+## 📸 Application Screenshot
+
+### SolarGuard AI Dashboard
+
+![SolarGuard AI Dashboard](dashboard.webp)
+
 ## ✨ Key Features
 
 - Thermal image-based fault detection
